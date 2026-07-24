@@ -1,5 +1,4 @@
-<!-- DRAFT for github.com/nexo-tools/.github → profile/README.md (org profile).
-     The developer-facing face of the ecosystem. English (OSS norm). -->
+**English** · [Español](README.es.md) · [Português](README.pt.md)
 
 <div align="center">
 
@@ -30,7 +29,7 @@ Every tool runs fully standalone — the ecosystem is opt-in.
 
 ## How they fit together
 
-- **One identity.** All the tools share a design system ([`nexo-brand`](https://github.com/nexo-tools/nexo-tools)): a violet token palette (light + dark, WCAG AA), one isotype family, one shared chrome (header, app-switcher, footer). Swap the primary color by editing one file.
+- **One identity.** All the tools share a design system (`nexo-brand`): a violet token palette (light + dark, WCAG AA), one isotype family, one shared chrome (header, app-switcher, footer). Swap the primary color by editing one file.
 - **One optional account.** **Nexo ID** is the ecosystem's OpenID Connect provider. Any tool can offer "log in with Nexo ID" (authorization code + PKCE, id_token verified against JWKS, nonce, RP-initiated logout) — but every tool also works with its own standalone accounts. SSO is env-gated, off by default.
 - **One set of standards.** Every tool ships the same guarantees: three languages (es/en/pt), a help center, light + dark, mobile-first, a cookieless analytics option (no cookies, no third parties, respects Do Not Track), strict security headers/CSP, and a CI gate (Pint + static analysis + i18n sync + tests).
 
@@ -44,4 +43,4 @@ Every repo is MIT-licensed and self-hostable on cheap shared hosting. See each t
 
 ## Who
 
-Built by **[Álvaro](https://alvarocdev.com)** — the site is the technical face of the ecosystem (how each tool was built and why). Every commit is co-authored with Claude; AI-assisted, human-owned.
+Built by **[Alvaro](https://alvarocdev.com)** — the site is the technical face of the ecosystem (how each tool was built and why). Every commit is co-authored with Claude; AI-assisted, human-owned.
