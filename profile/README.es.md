@@ -24,8 +24,8 @@ Cada herramienta funciona de forma independiente — el ecosistema es opt-in.
 | **Nexo ID** | Una cuenta para todas — proveedor OAuth 2.0 / OIDC (PKCE, id_token, JWKS) | [nexoid.alvarocdev.com](https://nexoid.alvarocdev.com) | [nexo-id](https://github.com/nexo-tools/nexo-id) |
 | **Nexo Links** | Link-in-bio que hospedás vos (alternativa a Linktree), métricas sin cookies | [nexolinks.alvarocdev.com](https://nexolinks.alvarocdev.com) | [nexo-links](https://github.com/nexo-tools/nexo-links) |
 | **Nexo Agenda** | Reservas para negocios de servicios (alternativa a AgendaPro / Fresha) | [nexoagenda.alvarocdev.com](https://nexoagenda.alvarocdev.com) | [nexo-agenda](https://github.com/nexo-tools/nexo-agenda) |
-| **Nexo Short** | Acortador de URLs self-hosted con stats privadas y sin cookies | [nxo.li](https://nxo.li) | [nexo-short](https://github.com/nexo-tools/nexo-short) |
-| **Nexo Events** | Entradas, pases y check-in con QR | pronto | [nexo-events](https://github.com/nexo-tools/nexo-events) |
+| **Nexo Short** | Acortador de URLs self-hosted con stats privadas y sin cookies | [nexoshort.alvarocdev.com](https://nexoshort.alvarocdev.com) | [nexo-short](https://github.com/nexo-tools/nexo-short) |
+| **Nexo Events** | Entradas, pases y check-in con QR | [nexoevents.alvarocdev.com](https://nexoevents.alvarocdev.com) | [nexo-events](https://github.com/nexo-tools/nexo-events) |
 
 ## Cómo se relacionan
 
@@ -39,7 +39,7 @@ Laravel 13 · PHP 8.3+ · Blade + Alpine.js · Tailwind CSS · Pest · MySQL (SQ
 
 ## Self-hosting
 
-Cada repo es MIT y self-hosteable en shared hosting barato. Mirá el README de cada herramienta para el quickstart (clone → `.env` → install → migrate → serve). Multi-instancia: corré la tuya, apuntala a tu dominio, tus datos son tuyos.
+Cada repo es MIT y self-hosteable en shared hosting barato. Cada repo trae un `DEPLOYMENT.md` con los pasos reales y la referencia de entorno; el README es el recorrido. Multi-instancia: corré la tuya, apuntala a tu dominio, tus datos son tuyos.
 
 ## Quién
 

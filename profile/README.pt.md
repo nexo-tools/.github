@@ -24,8 +24,8 @@ Cada ferramenta funciona de forma independente — o ecossistema é opt-in.
 | **Nexo ID** | Uma conta para todas — provedor OAuth 2.0 / OIDC (PKCE, id_token, JWKS) | [nexoid.alvarocdev.com](https://nexoid.alvarocdev.com) | [nexo-id](https://github.com/nexo-tools/nexo-id) |
 | **Nexo Links** | Link-in-bio que você mesmo hospeda (alternativa ao Linktree), analytics sem cookies | [nexolinks.alvarocdev.com](https://nexolinks.alvarocdev.com) | [nexo-links](https://github.com/nexo-tools/nexo-links) |
 | **Nexo Agenda** | Agendamentos para negócios de serviços (alternativa a AgendaPro / Fresha) | [nexoagenda.alvarocdev.com](https://nexoagenda.alvarocdev.com) | [nexo-agenda](https://github.com/nexo-tools/nexo-agenda) |
-| **Nexo Short** | Encurtador de URLs self-hosted com stats privadas e sem cookies | [nxo.li](https://nxo.li) | [nexo-short](https://github.com/nexo-tools/nexo-short) |
-| **Nexo Events** | Ingressos, passes e check-in por QR | em breve | [nexo-events](https://github.com/nexo-tools/nexo-events) |
+| **Nexo Short** | Encurtador de URLs self-hosted com stats privadas e sem cookies | [nexoshort.alvarocdev.com](https://nexoshort.alvarocdev.com) | [nexo-short](https://github.com/nexo-tools/nexo-short) |
+| **Nexo Events** | Ingressos, passes e check-in por QR | [nexoevents.alvarocdev.com](https://nexoevents.alvarocdev.com) | [nexo-events](https://github.com/nexo-tools/nexo-events) |
 
 ## Como se relacionam
 
@@ -39,7 +39,7 @@ Laravel 13 · PHP 8.3+ · Blade + Alpine.js · Tailwind CSS · Pest · MySQL (SQ
 
 ## Self-hosting
 
-Cada repo é MIT e self-hostable em shared hosting barato. Veja o README de cada ferramenta para o quickstart (clone → `.env` → install → migrate → serve). Multi-instância: rode a sua, aponte para o seu domínio, seus dados são seus.
+Cada repo é MIT e self-hostable em shared hosting barato. Cada repo traz um `DEPLOYMENT.md` com os passos reais e a referência de ambiente; o README é o passeio. Multi-instância: rode a sua, aponte para o seu domínio, seus dados são seus.
 
 ## Quem
 

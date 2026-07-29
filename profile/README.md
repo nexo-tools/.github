@@ -24,8 +24,8 @@ Every tool runs fully standalone — the ecosystem is opt-in.
 | **Nexo ID** | One account for every tool — OAuth 2.0 / OIDC provider (PKCE, id_token, JWKS) | [nexoid.alvarocdev.com](https://nexoid.alvarocdev.com) | [nexo-id](https://github.com/nexo-tools/nexo-id) |
 | **Nexo Links** | Link-in-bio you host yourself (Linktree alternative), cookieless analytics | [nexolinks.alvarocdev.com](https://nexolinks.alvarocdev.com) | [nexo-links](https://github.com/nexo-tools/nexo-links) |
 | **Nexo Agenda** | Bookings for service businesses (AgendaPro / Fresha alternative) | [nexoagenda.alvarocdev.com](https://nexoagenda.alvarocdev.com) | [nexo-agenda](https://github.com/nexo-tools/nexo-agenda) |
-| **Nexo Short** | Self-hosted URL shortener with private, cookieless stats | [nxo.li](https://nxo.li) | [nexo-short](https://github.com/nexo-tools/nexo-short) |
-| **Nexo Events** | Event tickets, passes and QR check-in | soon | [nexo-events](https://github.com/nexo-tools/nexo-events) |
+| **Nexo Short** | Self-hosted URL shortener with private, cookieless stats | [nexoshort.alvarocdev.com](https://nexoshort.alvarocdev.com) | [nexo-short](https://github.com/nexo-tools/nexo-short) |
+| **Nexo Events** | Event tickets, passes and QR check-in | [nexoevents.alvarocdev.com](https://nexoevents.alvarocdev.com) | [nexo-events](https://github.com/nexo-tools/nexo-events) |
 
 ## How they fit together
 
@@ -39,7 +39,7 @@ Laravel 13 · PHP 8.3+ · Blade + Alpine.js · Tailwind CSS · Pest · MySQL (SQ
 
 ## Self-hosting
 
-Every repo is MIT-licensed and self-hostable on cheap shared hosting. See each tool's README for a quickstart (clone → `.env` → install → migrate → serve). Multi-instance friendly: run your own, point it at your own domain, own your data.
+Every repo is MIT-licensed and self-hostable on cheap shared hosting. Each repo ships a `DEPLOYMENT.md` with the real steps and the environment reference; the README is the tour. Multi-instance friendly: run your own, point it at your own domain, own your data.
 
 ## Who
 
